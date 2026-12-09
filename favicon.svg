@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-48 -48 696 696">
+    <rect x="-48" y="-48" width="696" height="696" rx="150" fill="#070917" />
+    <g fill="#62ecec">
+        <rect x="289" y="6" width="22" height="46" rx="11" />
+        <rect x="289" y="6" width="22" height="46" rx="11" transform="rotate(90 300 300)" />
+        <rect x="289" y="6" width="22" height="46" rx="11" transform="rotate(180 300 300)" />
+        <rect x="289" y="6" width="22" height="46" rx="11" transform="rotate(270 300 300)" />
+        <rect x="289" y="18" width="22" height="66" rx="11" transform="rotate(45 300 300)" />
+        <rect x="289" y="18" width="22" height="66" rx="11" transform="rotate(135 300 300)" />
+        <rect x="289" y="18" width="22" height="66" rx="11" transform="rotate(225 300 300)" />
+        <rect x="289" y="18" width="22" height="66" rx="11" transform="rotate(315 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(22.5 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(67.5 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(112.5 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(157.5 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(202.5 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(247.5 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(292.5 300 300)" />
+        <rect x="289" y="34" width="22" height="102" rx="11" transform="rotate(337.5 300 300)" />
+        <path d="M 291.7 112.8 Q 300 84 308.3 112.8 L 330.6 190.2 Q 336.7 211.3 357 202.7 L 399.7 184.5 Q 427.3 172.7 415.5 200.3 L 397.3 243 Q 388.7 263.3 409.8 269.4 L 487.2 291.7 Q 516 300 487.2 308.3 L 409.8 330.6 Q 388.7 336.7 397.3 357 L 415.5 399.7 Q 427.3 427.3 399.7 415.5 L 357 397.3 Q 336.7 388.7 330.6 409.8 L 308.3 487.2 Q 300 516 291.7 487.2 L 269.4 409.8 Q 263.3 388.7 243 397.3 L 200.3 415.5 Q 172.7 427.3 184.5 399.7 L 202.7 357 Q 211.3 336.7 190.2 330.6 L 112.8 308.3 Q 84 300 112.8 291.7 L 190.2 269.4 Q 211.3 263.3 202.7 243 L 184.5 200.3 Q 172.7 172.7 200.3 184.5 L 243 202.7 Q 263.3 211.3 269.4 190.2 Z" />
+    </g>
+</svg>
